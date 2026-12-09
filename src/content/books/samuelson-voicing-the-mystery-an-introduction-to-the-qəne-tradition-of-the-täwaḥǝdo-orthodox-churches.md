@@ -12,7 +12,7 @@ description: This volume offers a new study of Qǝne, the extemporaneous sacred
   customs. The Introduction traces Qǝne’s history and liturgical role, examines
   the challenges of interpreting its multiple layers of meaning, and explains
   the translation method developed for this study.
-orderOnPage: 2
+orderOnPage: 4
 readLink: https://www.fulcrum.org/epubs/td96k625f?locale=en
 buyLink: https://services.publishing.umich.edu/Books/V/Voicing-the-Mystery-An-Introduction-to-the-Q-ne-Tradition-of-the-Taewa-do-Orthodox-Churches2
 ---
