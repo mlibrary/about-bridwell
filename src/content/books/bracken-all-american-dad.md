@@ -20,7 +20,7 @@ description: If the list, as Umberto Eco once claimed, is the basis of culture,
   supplication?—on bringing the contradictions of creating life in a
   necrophagous era into the kind of tension necessary to strike a chord or fire
   an arrow.
-orderOnPage: 3
+orderOnPage: 4
 readLink: fulcrum.org/epubs/c247dw46z?locale=en
 buyLink: https://services.publishing.umich.edu/mps/Books/A/All-American-Dad2
 ---
